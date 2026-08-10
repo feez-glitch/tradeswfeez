@@ -73,16 +73,22 @@ export function Header({
         ) : (
           // eslint-disable-next-line @next/next/no-img-element -- next/image is avoided here intentionally: it errors in the optimizer when /logo.png is absent locally; a plain img with onError gives the same silent fallback behaviour
           <img
-            src={logoSrc}
-            alt="App Logo"
-            className="h-8 w-auto object-contain"
-            onError={() => setLogoError(true)}
+            src="/feez-trade-logo.svg"
+             <img
+  
+  alt="Feez Trade"
+  className="h-8 w-auto object-contain"
+  onError={() => setLogoError(true)}
+/>
+      
           />
         )}
-        <h1 className="text-lg font-semibold text-foreground hidden sm:block">
-          {process.env.NEXT_PUBLIC_DERIV_APP_NAME ?? 'Deriv Trading'}
-        </h1>
-      </div>
+        h1 className="text-lg font-bold text-foreground hidden sm:block">
+  FEEZ TRADE
+</h1>
+          
+      
+     </div>
       <div className="flex items-center gap-3">
         {actions}
         {isAuthenticated && activeAccount && (
